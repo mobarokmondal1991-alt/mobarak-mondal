@@ -1,0 +1,6 @@
+{
+  "name": "ক্লাসিক টেলার্স — দোকান ও স্টক হিসাব",
+  "description": "দর্জি ও কাপড়ের দোকানের কাস্টমার বিলিং, বকেয়া আদায়, স্টক ব্যবস্থাপনা, বাজারের লিস্ট এবং Google Sheets সিঙ্ক অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
